@@ -1,3 +1,16 @@
-履帶專題 
+### 履帶機器人 專題進度
 
-[履帶專題1-馬達控制](https://github.com/wetwilliam/tracked_robot_manual/wiki/%E5%B1%A5%E5%B8%B6%E5%B0%88%E9%A1%8C1-%E9%A6%AC%E9%81%94%E6%8E%A7%E5%88%B6)
+怕大家忘記我們有很多進度，以後都會在這邊更新喔。 
+
+
+*  4/19-4/26
+ [履帶專題1-馬達控制](https://github.com/wetwilliam/tracked_robot_manual/wiki/%E5%B1%A5%E5%B8%B6%E5%B0%88%E9%A1%8C1-%E9%A6%AC%E9%81%94%E6%8E%A7%E5%88%B6)
+
+* 4/27-5/3 履帶專題2-超音波sensor
+
+* 5/4-5/10 履帶專題3-影像處理
+
+* 5/11-5/17 履帶專題4-Qt介紹與ROS整合
+
+* 5/18-5/31 履帶專題5 爬樓梯
+
