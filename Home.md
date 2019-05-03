@@ -6,7 +6,7 @@
 *  4/19-4/26
  [履帶專題1-馬達控制](https://github.com/wetwilliam/tracked_robot_manual/wiki/%E5%B1%A5%E5%B8%B6%E5%B0%88%E9%A1%8C1-%E9%A6%AC%E9%81%94%E6%8E%A7%E5%88%B6)
 
-* 4/27-5/3 履帶專題2-超音波sensor
+* 4/27-5/3 [履帶專題2-超音波sensor](https://github.com/wetwilliam/tracked_robot_3/wiki/%E5%B1%A5%E5%B8%B6%E5%B0%88%E9%A1%8C2-%E8%B6%85%E9%9F%B3%E6%B3%A2sensor)
 
 * 5/4-5/10 履帶專題3-影像處理
 
