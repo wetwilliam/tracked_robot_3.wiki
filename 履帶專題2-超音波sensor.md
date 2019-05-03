@@ -2,7 +2,7 @@
 
 本次實驗使用Udoo內建的Arduino GPIO 來控制超音波sensor。
 
-![Udoo_pinoutext](https://imgur.com/a/bSD8a5W)
+![Udoo_pinoutext](https://imgur.com/0MJRzwY)
 
 1. [arduino程式](https://github.com/wetwilliam/tracked_robot_3/blob/master/ros_ultrasonic/ros_ultrasonic.ino)
 
