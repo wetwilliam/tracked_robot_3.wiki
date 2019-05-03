@@ -7,8 +7,12 @@
 
 2. [ROS 接收端](https://github.com/wetwilliam/tracked_robot_3/blob/master/tracked_robot/src/ultrasonic.cpp)
 
+3. [arduino程式說明](http://atceiling.blogspot.com/2017/03/arduino_28.html)
+
 3. Udoo IO圖
 ![Udoo_pinoutext](https://imgur.com/0MJRzwY.jpg)
+
+
 
 
  
