@@ -8,7 +8,7 @@
 
 * 4/27-5/3 [履帶專題2-超音波sensor](https://github.com/wetwilliam/tracked_robot_3/wiki/%E5%B1%A5%E5%B8%B6%E5%B0%88%E9%A1%8C2-%E8%B6%85%E9%9F%B3%E6%B3%A2sensor)
 
-* 5/4-5/10 履帶專題3-影像處理
+* 5/4-5/10 [履帶專題3-雲台馬達與Xtion攝影機](https://github.com/wetwilliam/tracked_robot_3/wiki/%E5%B1%A5%E5%B8%B6%E5%B0%88%E9%A1%8C3-%E9%9B%B2%E5%8F%B0%E9%A6%AC%E9%81%94%E8%88%87Xtion%E6%94%9D%E5%BD%B1%E6%A9%9F)
 
 * 5/11-5/17 履帶專題4-Qt介紹與ROS整合
 
