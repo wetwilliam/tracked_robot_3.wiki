@@ -119,9 +119,58 @@ You can create a qt_ros package with the command
 
 
 
+### 4. CmakeList Qt 5 version
 
 
-### 4. Start your Qt programming journey
+```
+cmake_minimum_required(VERSION 2.8.0)
+project(qt_ui)
+set(CMAKE_INCLUDE_CURRENT_DIR ON)
+set(CMAKE_AUTOMOC ON)
+set(CMAKE_AUTOUIC ON)
+##############################################################################
+# Catkin
+##############################################################################
+find_package(catkin REQUIRED COMPONENTS
+    qt_build
+    roscpp)
+find_package(Qt5Widgets REQUIRED)
+find_package(Qt5Gui REQUIRED)
+find_package(Qt5Multimedia REQUIRED)
+find_package(Qt5MultimediaWidgets REQUIRED)
+find_package(Qt5OpenGL REQUIRED)
+find_package(Qt5Qml REQUIRED)
+find_package(Qt5Quick REQUIRED)
+set(QT_LIBRARIES Qt5::Widgets Qt5::Gui)#added
+
+include_directories(${catkin_INCLUDE_DIRS}
+    ${Qt5Widgets_LIBRARIES}
+    ${Qt5Widgets_INCLUDE_DIRS}
+    )
+catkin_package()
+##############################################################################
+# Sections
+##############################################################################
+file(GLOB QT_FORMS RELATIVE ${CMAKE_CURRENT_SOURCE_DIR} ui/*.ui)
+file(GLOB QT_RESOURCES RELATIVE ${CMAKE_CURRENT_SOURCE_DIR} resources/*.qrc)
+file(GLOB_RECURSE QT_MOC RELATIVE ${CMAKE_CURRENT_SOURCE_DIR} FOLLOW_SYMLINKS include/qt_ui/*.hpp)
+QT5_ADD_RESOURCES(QT_RESOURCES_CPP ${QT_RESOURCES})
+QT5_WRAP_UI(QT_FORMS_HPP ${QT_FORMS})
+QT5_WRAP_CPP(QT_MOC_HPP ${QT_MOC})
+##############################################################################
+# Sources
+##############################################################################
+file(GLOB_RECURSE QT_SOURCES RELATIVE ${CMAKE_CURRENT_SOURCE_DIR} FOLLOW_SYMLINKS src/*.cpp)
+##############################################################################
+# Binaries
+##############################################################################
+add_executable(qt_ui ${QT_SOURCES} ${QT_RESOURCES_CPP} ${QT_FORMS_HPP} ${QT_MOC_HPP})
+target_link_libraries(qt_ui ${QT_LIBRARIES} ${catkin_LIBRARIES})
+install(TARGETS qt_ui RUNTIME DESTINATION ${CATKIN_PACKAGE_BIN_DESTINATION})
+`
+```
+
+### 5. Start your Qt programming journey
 
 Here are few useful links, helping you learn more about Qt.
 
