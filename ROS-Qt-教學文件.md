@@ -167,7 +167,6 @@ file(GLOB_RECURSE QT_SOURCES RELATIVE ${CMAKE_CURRENT_SOURCE_DIR} FOLLOW_SYMLINK
 add_executable(qt_ui ${QT_SOURCES} ${QT_RESOURCES_CPP} ${QT_FORMS_HPP} ${QT_MOC_HPP})
 target_link_libraries(qt_ui ${QT_LIBRARIES} ${catkin_LIBRARIES})
 install(TARGETS qt_ui RUNTIME DESTINATION ${CATKIN_PACKAGE_BIN_DESTINATION})
-`
 ```
 
 ### 5. Start your Qt programming journey
